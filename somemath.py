@@ -6,3 +6,6 @@ def somemath(thing1, thing2):
     if time() % 2 == 0:
         return thing1 + thing2
     return thing1 - thing2
+
+
+print("hi")
